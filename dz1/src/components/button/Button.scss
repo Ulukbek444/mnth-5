@@ -1,0 +1,14 @@
+.ButtonWrapper {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Button {
+  width: 100px;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+  background-color: #0d1115;
+  color: yellow;
+}
